@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Mutts Grooming",
+  "description": "Bold, bright, playful and energetic hero section for Bubble Mutts pet grooming salon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
